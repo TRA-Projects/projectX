@@ -6,8 +6,14 @@ namespace ProjecX
         public static void Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
-
+            //add dbcontext
             // Add services to the container.
+
+            //add all repos
+
+            // add all services
+
+
 
             builder.Services.AddControllers();
             
